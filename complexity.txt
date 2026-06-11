@@ -1,0 +1,8 @@
+Concept                    Time Complexity
+Single Loop                   o(n)
+Nested Loop                   o(n^2)
+Binary Search                 o(logn)
+Merge Sort                    o(nlogn)
+HashMap Lookup               o(1)avrage
+DFS Traversal                o(V+E)
+BFS Traversal                o(V+E)
